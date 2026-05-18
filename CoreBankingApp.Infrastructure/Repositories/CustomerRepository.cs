@@ -5,17 +5,13 @@ using Microsoft.EntityFrameworkCore;
 
 namespace CoreBankingApp.Infrastructure.Repositories;
 
-public class CustomerRepository : ICustomerRepository
+public class CustomerRepository(IDbContextFactory<CoreBankingAppDbContext> factory) : ICustomerRepository
 {
-    private readonly CoreBankingAppDbContext _context;
+    private readonly CoreBankingAppDbContext _context = factory.CreateDbContext();
 
-    public CustomerRepository(IDbContextFactory<CoreBankingAppDbContext> factory)
+    public async Task AddCustomerAsync(Customer Customer)
     {
-        _context = factory.CreateDbContext();
-    }
-
-    public Task AddCustomerAsync(Customer Customer)
-    {
-        throw new NotImplementedException();
+        _context.Customers.Add(Customer);
+        await _context.SaveChangesAsync();
     }
 }

@@ -1,0 +1,48 @@
+﻿@page "/add-new-customer"
+@inject NavigationManager NavigationManager
+@inject ICustomerRepository CustomerRepository
+
+<PageTitle>Add New Customer</PageTitle>
+
+<div class="row justify-content-center">
+    <div class="col-6">
+        <EditForm Enhance="true" FormName="AddCustomerForm" OnValidSubmit="AddCustomer" Model="Customer">
+            <h3>Add New Customer</h3>
+
+            <div class="mb-3">
+                <label for="name" class="form-label">
+                    Customer Name
+                </label>
+                <InputText id="name" @bind-Value="Customer.Name" class="form-control" />
+            </div>
+            
+            <div class="mb-3">
+                <label for="email-address" class="form-label">
+                    Email address
+                </label>
+                <InputText id="email-address" @bind-Value="Customer.EmailAddress" class="form-control" />
+            </div>
+
+            <div class="mb-3">
+                <label for="phone-number" class="form-label">
+                    Phone Number
+                </label>
+                <InputText id="phone-number" @bind-Value="Customer.PhoneNumber" class="form-control" />
+            </div>
+
+            <div class="mb-3">
+                <button class="btn btn-primary shadow-none">Save</button>
+            </div>
+        </EditForm>
+    </div>
+</div>
+
+@code {
+    [SupplyParameterFromForm]
+    private Customer Customer { get; set; } = default!;
+
+    private async Task AddCustomer()
+    {
+        await CustomerRepository.AddCustomerAsync(Customer);
+    }
+}
