@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CoreBankingApp.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+64fad6948e34b36e7d4e709710d2d3743e6ed7f1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6ea99cd42bb1bd60fe154a65f8d0c1a50c5e9a5b")]
 [assembly: System.Reflection.AssemblyProductAttribute("CoreBankingApp.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CoreBankingApp.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
