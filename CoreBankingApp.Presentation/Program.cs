@@ -1,3 +1,7 @@
+using CoreBankingApp.Application.Interfaces;
+using Microsoft.EntityFrameworkCore;
+using CoreBankingApp.Infrastructure.Context;
+using CoreBankingApp.Infrastructure.Repositories;
 using CoreBankingApp.Presentation.Components;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -5,6 +9,9 @@ var builder = WebApplication.CreateBuilder(args);
 // Add services to the container.
 builder.Services.AddRazorComponents()
     .AddInteractiveServerComponents();
+
+builder.Services.AddDbContextFactory<CoreBankingAppDbContext>(options => options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
+builder.Services.AddScoped<ICustomerRepository, CustomerRepository>();
 
 var app = builder.Build();
 

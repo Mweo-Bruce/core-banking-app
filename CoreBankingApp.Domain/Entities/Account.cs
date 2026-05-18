@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace CoreBankingApp.Domain.Entities;
+﻿namespace CoreBankingApp.Domain.Entities;
 
 public class Account
 {

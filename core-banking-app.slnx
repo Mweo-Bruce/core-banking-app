@@ -1,1 +1,10 @@
-<Solution />
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="CoreBankingApp.Infrastructure/CoreBankingApp.Infrastructure.csproj" />
+    <Project Path="CoreBankingApp.Presentation/CoreBankingApp.Presentation.csproj" />
+  </Folder>
+  <Folder Name="/src/core/">
+    <Project Path="CoreBankingApp.Application/CoreBankingApp.Application.csproj" />
+    <Project Path="CoreBankingApp.Domain/CoreBankingApp.Domain.csproj" />
+  </Folder>
+</Solution>

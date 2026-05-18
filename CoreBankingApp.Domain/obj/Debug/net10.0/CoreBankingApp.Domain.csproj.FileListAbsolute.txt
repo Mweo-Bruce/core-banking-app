@@ -1,0 +1,12 @@
+C:\Users\mwmalupande\Desktop\learning.c#\.NET10\core-banking-app\CoreBankingApp.Domain\bin\Debug\net10.0\CoreBankingApp.Domain.deps.json
+C:\Users\mwmalupande\Desktop\learning.c#\.NET10\core-banking-app\CoreBankingApp.Domain\bin\Debug\net10.0\CoreBankingApp.Domain.dll
+C:\Users\mwmalupande\Desktop\learning.c#\.NET10\core-banking-app\CoreBankingApp.Domain\bin\Debug\net10.0\CoreBankingApp.Domain.pdb
+C:\Users\mwmalupande\Desktop\learning.c#\.NET10\core-banking-app\CoreBankingApp.Domain\obj\Debug\net10.0\CoreBankingApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mwmalupande\Desktop\learning.c#\.NET10\core-banking-app\CoreBankingApp.Domain\obj\Debug\net10.0\CoreBankingApp.Domain.AssemblyInfoInputs.cache
+C:\Users\mwmalupande\Desktop\learning.c#\.NET10\core-banking-app\CoreBankingApp.Domain\obj\Debug\net10.0\CoreBankingApp.Domain.AssemblyInfo.cs
+C:\Users\mwmalupande\Desktop\learning.c#\.NET10\core-banking-app\CoreBankingApp.Domain\obj\Debug\net10.0\CoreBankingApp.Domain.csproj.CoreCompileInputs.cache
+C:\Users\mwmalupande\Desktop\learning.c#\.NET10\core-banking-app\CoreBankingApp.Domain\obj\Debug\net10.0\CoreBankingApp.Domain.sourcelink.json
+C:\Users\mwmalupande\Desktop\learning.c#\.NET10\core-banking-app\CoreBankingApp.Domain\obj\Debug\net10.0\CoreBankingApp.Domain.dll
+C:\Users\mwmalupande\Desktop\learning.c#\.NET10\core-banking-app\CoreBankingApp.Domain\obj\Debug\net10.0\refint\CoreBankingApp.Domain.dll
+C:\Users\mwmalupande\Desktop\learning.c#\.NET10\core-banking-app\CoreBankingApp.Domain\obj\Debug\net10.0\CoreBankingApp.Domain.pdb
+C:\Users\mwmalupande\Desktop\learning.c#\.NET10\core-banking-app\CoreBankingApp.Domain\obj\Debug\net10.0\ref\CoreBankingApp.Domain.dll

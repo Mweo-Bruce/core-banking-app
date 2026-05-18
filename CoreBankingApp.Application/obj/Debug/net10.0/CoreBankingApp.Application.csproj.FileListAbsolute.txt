@@ -1,0 +1,16 @@
+C:\Users\mwmalupande\Desktop\learning.c#\.NET10\core-banking-app\CoreBankingApp.Application\bin\Debug\net10.0\CoreBankingApp.Application.deps.json
+C:\Users\mwmalupande\Desktop\learning.c#\.NET10\core-banking-app\CoreBankingApp.Application\bin\Debug\net10.0\CoreBankingApp.Application.dll
+C:\Users\mwmalupande\Desktop\learning.c#\.NET10\core-banking-app\CoreBankingApp.Application\bin\Debug\net10.0\CoreBankingApp.Application.pdb
+C:\Users\mwmalupande\Desktop\learning.c#\.NET10\core-banking-app\CoreBankingApp.Application\bin\Debug\net10.0\CoreBankingApp.Domain.dll
+C:\Users\mwmalupande\Desktop\learning.c#\.NET10\core-banking-app\CoreBankingApp.Application\bin\Debug\net10.0\CoreBankingApp.Domain.pdb
+C:\Users\mwmalupande\Desktop\learning.c#\.NET10\core-banking-app\CoreBankingApp.Application\obj\Debug\net10.0\CoreBankingApp.Application.csproj.AssemblyReference.cache
+C:\Users\mwmalupande\Desktop\learning.c#\.NET10\core-banking-app\CoreBankingApp.Application\obj\Debug\net10.0\CoreBankingApp.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mwmalupande\Desktop\learning.c#\.NET10\core-banking-app\CoreBankingApp.Application\obj\Debug\net10.0\CoreBankingApp.Application.AssemblyInfoInputs.cache
+C:\Users\mwmalupande\Desktop\learning.c#\.NET10\core-banking-app\CoreBankingApp.Application\obj\Debug\net10.0\CoreBankingApp.Application.AssemblyInfo.cs
+C:\Users\mwmalupande\Desktop\learning.c#\.NET10\core-banking-app\CoreBankingApp.Application\obj\Debug\net10.0\CoreBankingApp.Application.csproj.CoreCompileInputs.cache
+C:\Users\mwmalupande\Desktop\learning.c#\.NET10\core-banking-app\CoreBankingApp.Application\obj\Debug\net10.0\CoreBankingApp.Application.sourcelink.json
+C:\Users\mwmalupande\Desktop\learning.c#\.NET10\core-banking-app\CoreBankingApp.Application\obj\Debug\net10.0\CoreBank.270138F7.Up2Date
+C:\Users\mwmalupande\Desktop\learning.c#\.NET10\core-banking-app\CoreBankingApp.Application\obj\Debug\net10.0\CoreBankingApp.Application.dll
+C:\Users\mwmalupande\Desktop\learning.c#\.NET10\core-banking-app\CoreBankingApp.Application\obj\Debug\net10.0\refint\CoreBankingApp.Application.dll
+C:\Users\mwmalupande\Desktop\learning.c#\.NET10\core-banking-app\CoreBankingApp.Application\obj\Debug\net10.0\CoreBankingApp.Application.pdb
+C:\Users\mwmalupande\Desktop\learning.c#\.NET10\core-banking-app\CoreBankingApp.Application\obj\Debug\net10.0\ref\CoreBankingApp.Application.dll
